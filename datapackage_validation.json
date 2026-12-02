@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 0.251,
+  "time": 0.129,
   "errors": [],
   "tasks": [
     {
@@ -63,7 +63,7 @@
           "rows": 207
         }
       },
-      "time": 0.053,
+      "time": 0.031,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -25161,13 +25161,13 @@
         "scheme": "file",
         "title": "Empenhos",
         "stats": {
-          "hash": "03f57949fc5353ccc7c3ce3ee749fae4",
-          "bytes": 214894,
+          "hash": "5550f75b4ca86a96bf2781036354bf92",
+          "bytes": 217225,
           "fields": 30,
-          "rows": 611
+          "rows": 618
         }
       },
-      "time": 0.075,
+      "time": 0.038,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -25235,7 +25235,7 @@
           "rows": 41
         }
       },
-      "time": 0.011,
+      "time": 0.005,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -25349,13 +25349,13 @@
         "scheme": "file",
         "title": "Órgãos",
         "stats": {
-          "hash": "e9c41ce2b67ebd31a220031a7d256a36",
-          "bytes": 4408,
+          "hash": "aed4246041d6bbdb0606818bbdf99177",
+          "bytes": 4421,
           "fields": 17,
           "rows": 29
         }
       },
-      "time": 0.028,
+      "time": 0.014,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -25451,7 +25451,7 @@
           "rows": 5
         }
       },
-      "time": 0.014,
+      "time": 0.007,
       "scope": [
         "hash-count-error",
         "byte-count-error",
