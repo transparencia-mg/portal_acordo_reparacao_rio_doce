@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 0.129,
+  "time": 0.224,
   "errors": [],
   "tasks": [
     {
@@ -57,13 +57,13 @@
         "scheme": "file",
         "title": "Rendimentos",
         "stats": {
-          "hash": "8b95ea9561c1ebc478c9378cdb2e2f87",
-          "bytes": 36556,
+          "hash": "2eafbfca8c06ad7b711dcf7bd8e2e8e7",
+          "bytes": 38150,
           "fields": 9,
-          "rows": 207
+          "rows": 216
         }
       },
-      "time": 0.031,
+      "time": 0.048,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -24993,6 +24993,1086 @@
           "description": "This row has more values compared to the header row (the first row in the data source). A key concept is that all the rows in tabular data must have the same number of columns."
         },
         {
+          "cell": "2026,0",
+          "fieldName": "ano_de_exercicio",
+          "fieldNumber": 1,
+          "fieldPosition": 1,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445683,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "1799937,0"
+          ],
+          "rowNumber": 207,
+          "rowPosition": 208,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"2026,0\" in row \"208\" and field \"ano_de_exercicio\" at position \"1\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9999,0",
+          "fieldName": "unidade_orcamentaria_codigo",
+          "fieldNumber": 3,
+          "fieldPosition": 3,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445683,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "1799937,0"
+          ],
+          "rowNumber": 207,
+          "rowPosition": 208,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9999,0\" in row \"208\" and field \"unidade_orcamentaria_codigo\" at position \"3\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9445683,0",
+          "fieldName": "fonte_recurso_codigo",
+          "fieldNumber": 7,
+          "fieldPosition": 7,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445683,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "1799937,0"
+          ],
+          "rowNumber": 207,
+          "rowPosition": 208,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9445683,0\" in row \"208\" and field \"fonte_recurso_codigo\" at position \"7\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "1799937,0",
+          "fieldName": "",
+          "fieldNumber": 9,
+          "fieldPosition": 10,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445683,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "1799937,0"
+          ],
+          "rowNumber": 207,
+          "rowPosition": 208,
+          "code": "extra-cell",
+          "name": "Extra Cell",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "",
+          "message": "Row at position \"208\" has an extra value in field at position \"10\"",
+          "description": "This row has more values compared to the header row (the first row in the data source). A key concept is that all the rows in tabular data must have the same number of columns."
+        },
+        {
+          "cell": "2026,0",
+          "fieldName": "ano_de_exercicio",
+          "fieldNumber": 1,
+          "fieldPosition": 1,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445684,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "36447,34"
+          ],
+          "rowNumber": 208,
+          "rowPosition": 209,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"2026,0\" in row \"209\" and field \"ano_de_exercicio\" at position \"1\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9999,0",
+          "fieldName": "unidade_orcamentaria_codigo",
+          "fieldNumber": 3,
+          "fieldPosition": 3,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445684,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "36447,34"
+          ],
+          "rowNumber": 208,
+          "rowPosition": 209,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9999,0\" in row \"209\" and field \"unidade_orcamentaria_codigo\" at position \"3\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9445684,0",
+          "fieldName": "fonte_recurso_codigo",
+          "fieldNumber": 7,
+          "fieldPosition": 7,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445684,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "36447,34"
+          ],
+          "rowNumber": 208,
+          "rowPosition": 209,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9445684,0\" in row \"209\" and field \"fonte_recurso_codigo\" at position \"7\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "36447,34",
+          "fieldName": "",
+          "fieldNumber": 9,
+          "fieldPosition": 10,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445684,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "36447,34"
+          ],
+          "rowNumber": 208,
+          "rowPosition": 209,
+          "code": "extra-cell",
+          "name": "Extra Cell",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "",
+          "message": "Row at position \"209\" has an extra value in field at position \"10\"",
+          "description": "This row has more values compared to the header row (the first row in the data source). A key concept is that all the rows in tabular data must have the same number of columns."
+        },
+        {
+          "cell": "2026,0",
+          "fieldName": "ano_de_exercicio",
+          "fieldNumber": 1,
+          "fieldPosition": 1,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445703,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "357392,52"
+          ],
+          "rowNumber": 209,
+          "rowPosition": 210,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"2026,0\" in row \"210\" and field \"ano_de_exercicio\" at position \"1\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9999,0",
+          "fieldName": "unidade_orcamentaria_codigo",
+          "fieldNumber": 3,
+          "fieldPosition": 3,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445703,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "357392,52"
+          ],
+          "rowNumber": 209,
+          "rowPosition": 210,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9999,0\" in row \"210\" and field \"unidade_orcamentaria_codigo\" at position \"3\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9445703,0",
+          "fieldName": "fonte_recurso_codigo",
+          "fieldNumber": 7,
+          "fieldPosition": 7,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445703,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "357392,52"
+          ],
+          "rowNumber": 209,
+          "rowPosition": 210,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9445703,0\" in row \"210\" and field \"fonte_recurso_codigo\" at position \"7\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "357392,52",
+          "fieldName": "",
+          "fieldNumber": 9,
+          "fieldPosition": 10,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445703,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "357392,52"
+          ],
+          "rowNumber": 209,
+          "rowPosition": 210,
+          "code": "extra-cell",
+          "name": "Extra Cell",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "",
+          "message": "Row at position \"210\" has an extra value in field at position \"10\"",
+          "description": "This row has more values compared to the header row (the first row in the data source). A key concept is that all the rows in tabular data must have the same number of columns."
+        },
+        {
+          "cell": "2026,0",
+          "fieldName": "ano_de_exercicio",
+          "fieldNumber": 1,
+          "fieldPosition": 1,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445716,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "9106739,46"
+          ],
+          "rowNumber": 210,
+          "rowPosition": 211,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"2026,0\" in row \"211\" and field \"ano_de_exercicio\" at position \"1\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9999,0",
+          "fieldName": "unidade_orcamentaria_codigo",
+          "fieldNumber": 3,
+          "fieldPosition": 3,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445716,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "9106739,46"
+          ],
+          "rowNumber": 210,
+          "rowPosition": 211,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9999,0\" in row \"211\" and field \"unidade_orcamentaria_codigo\" at position \"3\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9445716,0",
+          "fieldName": "fonte_recurso_codigo",
+          "fieldNumber": 7,
+          "fieldPosition": 7,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445716,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "9106739,46"
+          ],
+          "rowNumber": 210,
+          "rowPosition": 211,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9445716,0\" in row \"211\" and field \"fonte_recurso_codigo\" at position \"7\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9106739,46",
+          "fieldName": "",
+          "fieldNumber": 9,
+          "fieldPosition": 10,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445716,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "9106739,46"
+          ],
+          "rowNumber": 210,
+          "rowPosition": 211,
+          "code": "extra-cell",
+          "name": "Extra Cell",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "",
+          "message": "Row at position \"211\" has an extra value in field at position \"10\"",
+          "description": "This row has more values compared to the header row (the first row in the data source). A key concept is that all the rows in tabular data must have the same number of columns."
+        },
+        {
+          "cell": "2026,0",
+          "fieldName": "ano_de_exercicio",
+          "fieldNumber": 1,
+          "fieldPosition": 1,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445718,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "2521556,25"
+          ],
+          "rowNumber": 211,
+          "rowPosition": 212,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"2026,0\" in row \"212\" and field \"ano_de_exercicio\" at position \"1\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9999,0",
+          "fieldName": "unidade_orcamentaria_codigo",
+          "fieldNumber": 3,
+          "fieldPosition": 3,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445718,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "2521556,25"
+          ],
+          "rowNumber": 211,
+          "rowPosition": 212,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9999,0\" in row \"212\" and field \"unidade_orcamentaria_codigo\" at position \"3\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9445718,0",
+          "fieldName": "fonte_recurso_codigo",
+          "fieldNumber": 7,
+          "fieldPosition": 7,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445718,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "2521556,25"
+          ],
+          "rowNumber": 211,
+          "rowPosition": 212,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9445718,0\" in row \"212\" and field \"fonte_recurso_codigo\" at position \"7\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "2521556,25",
+          "fieldName": "",
+          "fieldNumber": 9,
+          "fieldPosition": 10,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445718,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "2521556,25"
+          ],
+          "rowNumber": 211,
+          "rowPosition": 212,
+          "code": "extra-cell",
+          "name": "Extra Cell",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "",
+          "message": "Row at position \"212\" has an extra value in field at position \"10\"",
+          "description": "This row has more values compared to the header row (the first row in the data source). A key concept is that all the rows in tabular data must have the same number of columns."
+        },
+        {
+          "cell": "2026,0",
+          "fieldName": "ano_de_exercicio",
+          "fieldNumber": 1,
+          "fieldPosition": 1,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445719,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "3940727,07"
+          ],
+          "rowNumber": 212,
+          "rowPosition": 213,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"2026,0\" in row \"213\" and field \"ano_de_exercicio\" at position \"1\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9999,0",
+          "fieldName": "unidade_orcamentaria_codigo",
+          "fieldNumber": 3,
+          "fieldPosition": 3,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445719,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "3940727,07"
+          ],
+          "rowNumber": 212,
+          "rowPosition": 213,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9999,0\" in row \"213\" and field \"unidade_orcamentaria_codigo\" at position \"3\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9445719,0",
+          "fieldName": "fonte_recurso_codigo",
+          "fieldNumber": 7,
+          "fieldPosition": 7,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445719,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "3940727,07"
+          ],
+          "rowNumber": 212,
+          "rowPosition": 213,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9445719,0\" in row \"213\" and field \"fonte_recurso_codigo\" at position \"7\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "3940727,07",
+          "fieldName": "",
+          "fieldNumber": 9,
+          "fieldPosition": 10,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445719,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "3940727,07"
+          ],
+          "rowNumber": 212,
+          "rowPosition": 213,
+          "code": "extra-cell",
+          "name": "Extra Cell",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "",
+          "message": "Row at position \"213\" has an extra value in field at position \"10\"",
+          "description": "This row has more values compared to the header row (the first row in the data source). A key concept is that all the rows in tabular data must have the same number of columns."
+        },
+        {
+          "cell": "2026,0",
+          "fieldName": "ano_de_exercicio",
+          "fieldNumber": 1,
+          "fieldPosition": 1,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445721,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "2979016,27"
+          ],
+          "rowNumber": 213,
+          "rowPosition": 214,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"2026,0\" in row \"214\" and field \"ano_de_exercicio\" at position \"1\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9999,0",
+          "fieldName": "unidade_orcamentaria_codigo",
+          "fieldNumber": 3,
+          "fieldPosition": 3,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445721,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "2979016,27"
+          ],
+          "rowNumber": 213,
+          "rowPosition": 214,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9999,0\" in row \"214\" and field \"unidade_orcamentaria_codigo\" at position \"3\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9445721,0",
+          "fieldName": "fonte_recurso_codigo",
+          "fieldNumber": 7,
+          "fieldPosition": 7,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445721,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "2979016,27"
+          ],
+          "rowNumber": 213,
+          "rowPosition": 214,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9445721,0\" in row \"214\" and field \"fonte_recurso_codigo\" at position \"7\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "2979016,27",
+          "fieldName": "",
+          "fieldNumber": 9,
+          "fieldPosition": 10,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445721,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "2979016,27"
+          ],
+          "rowNumber": 213,
+          "rowPosition": 214,
+          "code": "extra-cell",
+          "name": "Extra Cell",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "",
+          "message": "Row at position \"214\" has an extra value in field at position \"10\"",
+          "description": "This row has more values compared to the header row (the first row in the data source). A key concept is that all the rows in tabular data must have the same number of columns."
+        },
+        {
+          "cell": "2026,0",
+          "fieldName": "ano_de_exercicio",
+          "fieldNumber": 1,
+          "fieldPosition": 1,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445763,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "7871745,62"
+          ],
+          "rowNumber": 214,
+          "rowPosition": 215,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"2026,0\" in row \"215\" and field \"ano_de_exercicio\" at position \"1\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9999,0",
+          "fieldName": "unidade_orcamentaria_codigo",
+          "fieldNumber": 3,
+          "fieldPosition": 3,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445763,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "7871745,62"
+          ],
+          "rowNumber": 214,
+          "rowPosition": 215,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9999,0\" in row \"215\" and field \"unidade_orcamentaria_codigo\" at position \"3\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9445763,0",
+          "fieldName": "fonte_recurso_codigo",
+          "fieldNumber": 7,
+          "fieldPosition": 7,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445763,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "7871745,62"
+          ],
+          "rowNumber": 214,
+          "rowPosition": 215,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9445763,0\" in row \"215\" and field \"fonte_recurso_codigo\" at position \"7\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "7871745,62",
+          "fieldName": "",
+          "fieldNumber": 9,
+          "fieldPosition": 10,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9445763,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "7871745,62"
+          ],
+          "rowNumber": 214,
+          "rowPosition": 215,
+          "code": "extra-cell",
+          "name": "Extra Cell",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "",
+          "message": "Row at position \"215\" has an extra value in field at position \"10\"",
+          "description": "This row has more values compared to the header row (the first row in the data source). A key concept is that all the rows in tabular data must have the same number of columns."
+        },
+        {
+          "cell": "2026,0",
+          "fieldName": "ano_de_exercicio",
+          "fieldNumber": 1,
+          "fieldPosition": 1,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9447774,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "1377,49"
+          ],
+          "rowNumber": 215,
+          "rowPosition": 216,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"2026,0\" in row \"216\" and field \"ano_de_exercicio\" at position \"1\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9999,0",
+          "fieldName": "unidade_orcamentaria_codigo",
+          "fieldNumber": 3,
+          "fieldPosition": 3,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9447774,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "1377,49"
+          ],
+          "rowNumber": 215,
+          "rowPosition": 216,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9999,0\" in row \"216\" and field \"unidade_orcamentaria_codigo\" at position \"3\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "9447774,0",
+          "fieldName": "fonte_recurso_codigo",
+          "fieldNumber": 7,
+          "fieldPosition": 7,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9447774,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "1377,49"
+          ],
+          "rowNumber": 215,
+          "rowPosition": 216,
+          "code": "type-error",
+          "name": "Type Error",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "type is \"integer/default\"",
+          "message": "Type error in the cell \"9447774,0\" in row \"216\" and field \"fonte_recurso_codigo\" at position \"7\": type is \"integer/default\"",
+          "description": "The value does not match the schema type and format for this field."
+        },
+        {
+          "cell": "1377,49",
+          "fieldName": "",
+          "fieldNumber": 9,
+          "fieldPosition": 10,
+          "cells": [
+            "2026,0",
+            "11,0",
+            "9999,0",
+            "EMG - ADMINISTRACAO DIRETA",
+            "1321.01.0.1.01.000",
+            "REMUNERACAO DEPOSITOS BANCARIOS - PRINC.",
+            "9447774,0",
+            "80,0",
+            "RECURSOS DO ACORDO DE REPACTUACAO DO RIO DOCE",
+            "1377,49"
+          ],
+          "rowNumber": 215,
+          "rowPosition": 216,
+          "code": "extra-cell",
+          "name": "Extra Cell",
+          "tags": [
+            "#table",
+            "#row",
+            "#cell"
+          ],
+          "note": "",
+          "message": "Row at position \"216\" has an extra value in field at position \"10\"",
+          "description": "This row has more values compared to the header row (the first row in the data source). A key concept is that all the rows in tabular data must have the same number of columns."
+        },
+        {
           "cells": [
             "",
             "",
@@ -25003,10 +26083,10 @@
             "",
             "",
             "",
-            "463480219,48"
+            "492095158,5"
           ],
-          "rowNumber": 207,
-          "rowPosition": 208,
+          "rowNumber": 216,
+          "rowPosition": 217,
           "code": "blank-row",
           "name": "Blank Row",
           "tags": [
@@ -25014,12 +26094,12 @@
             "#row"
           ],
           "note": "",
-          "message": "Row at position \"208\" is completely blank",
+          "message": "Row at position \"217\" is completely blank",
           "description": "This row is empty. A row should contain at least one value."
         }
       ],
       "stats": {
-        "errors": 831
+        "errors": 867
       },
       "valid": false
     },
@@ -25161,13 +26241,13 @@
         "scheme": "file",
         "title": "Empenhos",
         "stats": {
-          "hash": "5550f75b4ca86a96bf2781036354bf92",
-          "bytes": 217225,
+          "hash": "3878a459fa639d39de7e5cc1d1ab42b5",
+          "bytes": 220479,
           "fields": 30,
-          "rows": 618
+          "rows": 630
         }
       },
-      "time": 0.038,
+      "time": 0.068,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -25235,7 +26315,7 @@
           "rows": 41
         }
       },
-      "time": 0.005,
+      "time": 0.009,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -25349,13 +26429,13 @@
         "scheme": "file",
         "title": "Órgãos",
         "stats": {
-          "hash": "aed4246041d6bbdb0606818bbdf99177",
-          "bytes": 4421,
+          "hash": "3f998c55512928bdd52adb375fdae168",
+          "bytes": 4426,
           "fields": 17,
           "rows": 29
         }
       },
-      "time": 0.014,
+      "time": 0.025,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -25451,7 +26531,7 @@
           "rows": 5
         }
       },
-      "time": 0.007,
+      "time": 0.012,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -25637,7 +26717,7 @@
     }
   ],
   "stats": {
-    "errors": 836,
+    "errors": 872,
     "tasks": 5
   },
   "valid": false
